@@ -1,0 +1,7 @@
+class CartItem:
+    def __init__(self, id, name, price, amount_in_cart):
+        self.id = id
+        self.name = name
+        self.price = price
+        self.amount_in_cart = amount_in_cart
+        
